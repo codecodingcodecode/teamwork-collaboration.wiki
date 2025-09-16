@@ -1,6 +1,6 @@
 # Prototype Sketch
 
-![Prototype Sketch](../assets/Prototype_Sketch.jpeg)
+![Prototype Sketch](https://github.com/codecodingcodecode/teamwork-collaboration/blob/6efe3596b958ca36cf5501ae4132473a8d896a2b/assets/Prototype_Sketch.jpeg)
 
 The sketch shows the basic setup of the augmented canvas system.
 - On the **left side**, there is a surface with several **sticky notes** drawn as small flower icons.  
