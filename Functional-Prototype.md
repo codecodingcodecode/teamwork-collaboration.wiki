@@ -1,7 +1,7 @@
 # Prototype Sketch
 
 The sketch shows the basic setup of the augmented canvas system.
-
+![alt](https://drive.google.com/file/d/1JJ-ZtNaUWATghdSXVsV--tE-qjfp6SvY/view?usp=sharing)
 - On the **left side**, there is a surface with several **sticky notes** drawn as small flower icons.  
   These represent the brainstorming notes placed by participants.  
 - A **camera** is positioned above, pointing at the surface.  
