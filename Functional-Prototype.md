@@ -21,7 +21,7 @@ This makes “hot topics” or divergent thinking in group discussions immediate
 # Functional Specification: Augmented Canvas Clustering System
 
 ## Overview
-The system enhances group brainstorming sessions by capturing sticky notes** placed on a surface and translating them into a real-time visualization.  
+The system enhances group brainstorming sessions by capturing sticky notes placed on a surface and translating them into a real-time visualization.  
 Clusters of ideas are emphasized through larger, flower-like symbols, making areas of shared focus immediately visible to all participants.
 
 ---
