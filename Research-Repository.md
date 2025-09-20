@@ -79,11 +79,11 @@ http://dx.doi.org/10.1145/240080.240193
 Harrison and Dourish argue that while collaborative systems often use spatial metaphors to structure interaction, it is place—infused with cultural meaning, expectations, and social norms—that truly frames behavior. Drawing on architecture, urban design, and media space research, they distinguish “space” as the physical structure and “place” as the socially understood context. The paper suggests CSCW design should focus on creating a sense of place, enabling adaptation, appropriation, and meaningful social interaction, rather than relying solely on spatial models.
 
 ### Team Communication Platforms and Emergent Social Collaboration Practices
-10.1177/2329488415627273
+https://journals.sagepub.com/doi/abs/10.1177/2329488415627273
 
 This article investigates how team communication platforms (TCPs) such as Slack reshape collaborative work by combining functions of instant messaging, social networking, and enterprise software. Through content analysis of early adopter blog posts, the study finds that TCPs provide key affordances: communication visibility, integration across diverse tools, and flexible synchronicity (polysynchronicity). These affordances support knowledge sharing, social engagement, collaboration across boundaries, and attention management, but they also risk cognitive overload and “tunnel vision.” Ultimately, the paper argues TCPs enable innovative workflows and organizational transformation while also introducing new challenges in balancing communication intensity and focus
 
 ### Why Do Dominant Personalities Attain Influence in Face-to-Face Groups? The Competence-Signaling Effects of Trait Dominance
-10.1037/a0014201
+https://pubmed.ncbi.nlm.nih.gov/19159145/
 
 This paper examines why individuals high in trait dominance consistently emerge as influential in groups. Contrary to traditional theories that emphasize actual task competence, the authors show that dominance predicts influence because dominant individuals display behaviors (e.g., speaking assertively, maintaining eye contact, using expansive posture) that signal competence. Across two studies with task groups, dominant individuals were rated as more competent by peers, outside observers, and researchers, even after controlling for actual ability. These competence perceptions mediated their influence, with social competence cues playing a stronger role than task expertise. The findings highlight how group hierarchies can be shaped less by real ability and more by the performance of competence
