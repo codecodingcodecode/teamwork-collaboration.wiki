@@ -6,7 +6,6 @@ Use this wiki to navigate through each stage of the process.
 ---
 
 ## 📖 Design Process Stages
-- [[Design for Location Framework]]
 - [[Functional Prototype]]
 - [[Idea Generation]]
 - [[Initial prototype and user testing]]
