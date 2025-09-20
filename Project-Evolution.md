@@ -33,3 +33,7 @@ Encouraging participation, presence, contribution to the teamwork.
 Being more present. Engaging activity, initial 
 Ice Breaker 
 Make something that people could have fun with, to make the whole collaboration less awkward, build bonds
+
+### Article Inspiration
+**Slow Technology**
+https://dl.acm.org/doi/10.1007/PL00000019
