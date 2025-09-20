@@ -1,4 +1,4 @@
-# Teamwork Collaboration Wiki
+# Team F-ASMR Wiki
 
 Welcome to the design process documentation for our project.  
 Use this wiki to navigate through each stage of the process.
