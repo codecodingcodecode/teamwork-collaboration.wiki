@@ -1,4 +1,4 @@
-### ## Paper prototype
+### Paper prototype
 The first-round paper prototype was very bare bones and does not have a function screen to display live updates of the canvas. For the prototype one of our members drew and erased flowers on a whiteboard to simulate the screen.
 We conducted two rounds of user testing with a paper prototype, asking participants to brainstorm around the prompt: “How would you build a playground for adults?”. The sessions revealed a mixture of challenges and opportunities, which can be grouped into the following themes:
 ### Engagement and Disengagement
