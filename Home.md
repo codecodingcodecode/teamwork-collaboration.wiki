@@ -1,4 +1,4 @@
-### Welcome to Team F-ASMR's team Wiki. This Wiki records our design process throughout the semester. Use these links below to navigate and see our design journey. 
+### Welcome to Team F-ASMR's team Wiki. This Wiki records our design process throughout the semester. Use the links below to navigate and see our design journey. 
 
 Design Process:
 * [[01. Design Process Overview]]
